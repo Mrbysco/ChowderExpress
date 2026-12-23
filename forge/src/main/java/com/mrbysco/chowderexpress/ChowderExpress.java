@@ -1,6 +1,5 @@
 package com.mrbysco.chowderexpress;
 
-import com.mrbysco.chowderexpress.client.ClientHandler;
 import com.mrbysco.chowderexpress.registration.CartRegistry;
 import com.mrbysco.chowderexpress.registry.CartDataSerializers;
 import net.minecraft.world.item.CreativeModeTabs;
@@ -12,18 +11,12 @@ import net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent;
 @Mod(Constants.MOD_ID)
 public class ChowderExpress {
 
-	public ChowderExpress(IEventBus eventBus, Dist dist) {
+	public ChowderExpress(IEventBus eventBus) {
 		CommonClass.init();
 
 		CartDataSerializers.ENTITY_DATA_SERIALIZER.register(eventBus);
 
 		eventBus.addListener(this::buildCreativeContents);
-
-		if (dist.isClient()) {
-			eventBus.addListener(ClientHandler::registerPipelines);
-			eventBus.addListener(ClientHandler::registerEntityRenders);
-			eventBus.addListener(ClientHandler::registerLayerDefinitions);
-		}
 	}
 
 	private void buildCreativeContents(BuildCreativeModeTabContentsEvent event) {

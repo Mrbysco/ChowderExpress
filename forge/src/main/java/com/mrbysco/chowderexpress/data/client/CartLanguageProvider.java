@@ -10,7 +10,7 @@ import java.util.function.Supplier;
 
 public class CartLanguageProvider extends LanguageProvider {
 	public CartLanguageProvider(PackOutput packOutput) {
-		super(packOutput, Constants.MOD_ID, "en_us");
+		super(packOutput, "en_us");
 	}
 
 	@Override

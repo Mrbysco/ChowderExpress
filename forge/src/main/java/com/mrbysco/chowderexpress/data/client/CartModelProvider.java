@@ -1,6 +1,5 @@
 package com.mrbysco.chowderexpress.data.client;
 
-import com.mrbysco.chowderexpress.Constants;
 import com.mrbysco.chowderexpress.registration.CartRegistry;
 import net.minecraft.client.data.models.BlockModelGenerators;
 import net.minecraft.client.data.models.ItemModelGenerators;
@@ -10,7 +9,7 @@ import net.minecraft.data.PackOutput;
 
 public class CartModelProvider extends ModelProvider {
 	public CartModelProvider(PackOutput packOutput) {
-		super(packOutput, Constants.MOD_ID);
+		super(packOutput);
 	}
 
 	@Override

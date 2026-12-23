@@ -9,7 +9,7 @@ import net.neoforged.neoforge.common.data.SoundDefinitionsProvider;
 public class CartSoundProvider extends SoundDefinitionsProvider {
 
 	public CartSoundProvider(PackOutput packOutput) {
-		super(packOutput, Constants.MOD_ID);
+		super(packOutput);
 	}
 
 	@Override

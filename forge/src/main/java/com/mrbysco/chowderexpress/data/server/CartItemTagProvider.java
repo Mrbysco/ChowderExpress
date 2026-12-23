@@ -12,7 +12,7 @@ import java.util.concurrent.CompletableFuture;
 public class CartItemTagProvider extends ItemTagsProvider {
 
 	public CartItemTagProvider(PackOutput packOutput, CompletableFuture<HolderLookup.Provider> lookupProvider) {
-		super(packOutput, lookupProvider, Constants.MOD_ID);
+		super(packOutput, lookupProvider);
 	}
 
 	@Override

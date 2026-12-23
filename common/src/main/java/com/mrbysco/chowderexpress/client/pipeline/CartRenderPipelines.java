@@ -1,17 +1,18 @@
 package com.mrbysco.chowderexpress.client.pipeline;
 
+import com.mojang.blaze3d.pipeline.RenderPipeline;
 import com.mojang.blaze3d.vertex.DefaultVertexFormat;
 import com.mojang.renderpearl.api.pipeline.BlendFunction;
 import com.mojang.renderpearl.api.pipeline.ColorTargetState;
 import com.mojang.renderpearl.api.pipeline.DepthStencilState;
 import com.mojang.renderpearl.api.pipeline.PrimitiveTopology;
-import com.mojang.renderpearl.api.pipeline.RenderPipeline;
 import com.mrbysco.chowderexpress.Constants;
 import net.minecraft.client.renderer.BindGroupLayouts;
-import net.minecraft.client.renderer.RenderPipelines;
+import net.minecraft.client.renderer.pipeline.RenderPipelines;
 
 public class CartRenderPipelines {
-	public static final RenderPipeline.Snippet SOUP_SNIPPET = RenderPipeline.builder(RenderPipelines.MATRICES_FOG_LIGHT_DIR_SNIPPET)
+	public static final RenderPipeline.Snippet SOUP_SNIPPET = RenderPipeline.builder(RenderPipelines.MATRICES_FOG_SNIPPET)
+			.withBindGroupLayout(BindGroupLayouts.LIGHTING)
 			.withVertexShader("core/entity")
 			.withFragmentShader("core/entity")
 			.withBindGroupLayout(BindGroupLayouts.SAMPLER0_SAMPLER2)

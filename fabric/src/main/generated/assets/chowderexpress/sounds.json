@@ -1,21 +1,21 @@
 {
   "empty_bowl": {
     "sounds": [
-      "item/bucket/empty1",
+      "minecraft:item/bucket/empty1",
       {
-        "name": "item/bucket/empty1",
+        "name": "minecraft:item/bucket/empty1",
         "pitch": 0.9
       },
-      "item/bucket/empty2",
-      "item/bucket/empty3"
+      "minecraft:item/bucket/empty2",
+      "minecraft:item/bucket/empty3"
     ],
     "subtitle": "chowderexpress.subtitle.empty_bowl"
   },
   "fill_bowl": {
     "sounds": [
-      "item/bucket/fill1",
-      "item/bucket/fill2",
-      "item/bucket/fill3"
+      "minecraft:item/bucket/fill1",
+      "minecraft:item/bucket/fill2",
+      "minecraft:item/bucket/fill3"
     ],
     "subtitle": "chowderexpress.subtitle.fill_bowl"
   },

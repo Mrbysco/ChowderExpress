@@ -15,7 +15,7 @@ import java.util.Optional;
 public class FabricPlatformHelper implements IPlatformHelper {
 
 	@Override
-	public RailShape getRailDirection(BlockState state, Level level, BlockPos pos) {
+	public RailShape getRailShape(BlockState state, Level level, BlockPos pos) {
 		return state.getValue(((BaseRailBlock) state.getBlock()).getShapeProperty());
 	}
 

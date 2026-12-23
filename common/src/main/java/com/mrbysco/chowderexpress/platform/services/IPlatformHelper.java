@@ -19,7 +19,7 @@ public interface IPlatformHelper {
 	 * @param pos   The block position
 	 * @return The rail shape
 	 */
-	RailShape getRailDirection(BlockState state, Level level, BlockPos pos);
+	RailShape getRailShape(BlockState state, Level level, BlockPos pos);
 
 	/**
 	 * Get the soup data serializer.

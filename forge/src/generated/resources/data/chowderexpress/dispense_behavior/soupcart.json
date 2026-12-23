@@ -1,0 +1,8 @@
+[
+  {
+    "type": "chowderexpress:dispense_soup_cart"
+  },
+  {
+    "type": "minecraft:drop_item"
+  }
+]

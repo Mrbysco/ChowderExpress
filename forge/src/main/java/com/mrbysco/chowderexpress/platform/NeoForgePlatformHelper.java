@@ -15,8 +15,8 @@ import java.util.Optional;
 public class NeoForgePlatformHelper implements IPlatformHelper {
 
 	@Override
-	public RailShape getRailDirection(BlockState state, Level level, BlockPos pos) {
-		return ((BaseRailBlock) state.getBlock()).getRailDirection(state, level, pos, null);
+	public RailShape getRailShape(BlockState state, Level level, BlockPos pos) {
+		return ((BaseRailBlock) state.getBlock()).getRailShape(state, level, pos, null);
 	}
 
 	@Override

@@ -12,7 +12,7 @@ public abstract class SoupRenderTypes {
 
 	private static final BiFunction<Identifier, Boolean, RenderType> SOUP = Util.memoize(
 			(location, outline) -> {
-				RenderSetup rendersetup = RenderSetup.builder(CartRenderPipelines.SOUP)
+				RenderSetup rendersetup = RenderSetup.nonOitBuilder(CartRenderPipelines.SOUP)
 						.withTexture("Sampler0", location)
 						.useLightmap()
 						.useOverlay()
