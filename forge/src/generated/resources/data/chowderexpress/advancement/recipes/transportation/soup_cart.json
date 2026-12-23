@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "chowderexpress:soup_cart"
+        "recipes": "chowderexpress:soup_cart"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

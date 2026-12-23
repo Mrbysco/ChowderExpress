@@ -1,6 +1,6 @@
 package com.mrbysco.chowderexpress;
 
-import com.mojang.blaze3d.pipeline.RenderPipeline;
+import com.mojang.renderpearl.api.pipeline.RenderPipeline;
 import com.mrbysco.chowderexpress.client.SoupModellayer;
 import com.mrbysco.chowderexpress.client.model.SoupModel;
 import com.mrbysco.chowderexpress.client.pipeline.CartRenderPipelines;

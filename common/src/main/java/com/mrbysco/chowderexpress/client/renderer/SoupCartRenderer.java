@@ -58,7 +58,7 @@ public class SoupCartRenderer extends AbstractMinecartRenderer<SoupCart, SoupCar
 
 		float f3 = renderState.hurtTime;
 		if (f3 > 0.0F) {
-			poseStack.mulPose(Axis.XP.rotationDegrees(Mth.sin(f3) * f3 * renderState.damageTime / 10.0F * renderState.hurtDir));
+			poseStack.rotateDegrees(Axis.XP, Mth.sin(f3) * f3 * renderState.damageTime / 10.0F * renderState.hurtDir);
 		}
 
 		poseStack.scale(-1.0F, -1.0F, 1.0F);
@@ -69,8 +69,8 @@ public class SoupCartRenderer extends AbstractMinecartRenderer<SoupCart, SoupCar
 
 
 	private static <S extends MinecartRenderState> void newRender(S renderState, PoseStack poseStack) {
-		poseStack.mulPose(Axis.YP.rotationDegrees(renderState.yRot));
-		poseStack.mulPose(Axis.ZP.rotationDegrees(-renderState.xRot));
+		poseStack.rotateDegrees(Axis.YP, renderState.yRot);
+		poseStack.rotateDegrees(Axis.ZP, -renderState.xRot);
 		poseStack.translate(0.0F, 0.375F, 0.0F);
 	}
 
@@ -93,8 +93,8 @@ public class SoupCartRenderer extends AbstractMinecartRenderer<SoupCart, SoupCar
 		}
 
 		poseStack.translate(0.0F, 0.375F, 0.0F);
-		poseStack.mulPose(Axis.YP.rotationDegrees(180.0F - f1));
-		poseStack.mulPose(Axis.ZP.rotationDegrees(-f));
+		poseStack.rotateDegrees(Axis.YP, 180.0F - f1);
+		poseStack.rotateDegrees(Axis.ZP, -f);
 	}
 
 	private void renderSoup(SoupCartRenderState renderState, PoseStack poseStack, SubmitNodeCollector nodeCollector) {
@@ -112,16 +112,15 @@ public class SoupCartRenderer extends AbstractMinecartRenderer<SoupCart, SoupCar
 						SoupRenderTypes.getSoup(soupLocation),
 						renderState.lightCoords,
 						OverlayTexture.NO_OVERLAY,
-						renderState.outlineColor,
-						null
+						renderState.outlineColor
 				);
 			}
 		}
 	}
 
 	@Override
-	protected AABB getBoundingBoxForCulling(SoupCart cart) {
-		AABB aabb = super.getBoundingBoxForCulling(cart);
+	protected AABB getBoundingBoxForCulling(SoupCart cart, float partialTicks) {
+		AABB aabb = super.getBoundingBoxForCulling(cart, partialTicks);
 		return !cart.getDisplayBlockState().isAir() ? aabb.expandTowards(0.0, cart.getDisplayOffset() * 0.75F / 16.0F, 0.0) : aabb;
 	}
 
